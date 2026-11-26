@@ -1,0 +1,30 @@
+forums:
+  - name: V2EX Hot
+    type: v2ex
+    url: https://www.v2ex.com/api/topics/hot.json
+  - name: Linux Do Latest
+    type: linuxdo
+    url: https://linux.do/latest.json
+    category_id: null
+    # Optionally set category_slug to your public welfare/freebie category.
+  # Optional RSS source (node feeds work too):
+  # - name: V2EX All RSS
+  #   type: rss
+  #   url: https://www.v2ex.com/feed/tab/all.xml
+
+keywords:
+  - Google AI
+  - Gemini
+  - free
+  - 免费
+  - 羊毛
+  - Pro
+  - Ultra
+poll_interval_seconds: 600
+database: dealwatch.db
+
+# Empty values disable push. Prefer environment variables for real credentials.
+push:
+  bark_url: "" # Placeholder: https://api.day.app/YOUR_KEY/
+  telegram_bot_token: "" # Placeholder: YOUR_BOT_TOKEN
+  telegram_chat_id: "" # Placeholder: YOUR_CHAT_ID

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Example Deal Feed</title>
+    <link>https://forum.example.invalid/</link>
+    <description>Synthetic public deal examples</description>
+    <item>
+      <guid>example-deal-301</guid>
+      <title>Gemini Pro 免费 trial</title>
+      <link>https://forum.example.invalid/t/301</link>
+      <description><![CDATA[<p>A <strong>free</strong> Google AI offer.</p>]]></description>
+      <pubDate>Wed, 25 Nov 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <guid>example-discussion-302</guid>
+      <title>Mechanical keyboard discussion</title>
+      <link>https://forum.example.invalid/t/302</link>
+      <description>Switch preferences and typing experiences.</description>
+    </item>
+  </channel>
+</rss>
